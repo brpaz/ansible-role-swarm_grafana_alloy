@@ -1,5 +1,36 @@
 # CHANGELOG
 
+## v0.2.5 - 2026-12-01
+
+### What's Changed
+
+- fix(renovate): skip minimum release age for GitHub Actions digest updates @brpaz (#46)
+- ci: use Python 3.13 @brpaz (#47)
+- chore(renovate): upgrade config to best-practices structure @brpaz (#29)
+
+#### 🐛 Bug Fixes
+
+- fix(deps): move to molecule-plugins for ansible-core 2.19+ support @brpaz (#40)
+
+#### 🧩 Dependency Updates
+
+<details>
+<summary>12 changes</summary>
+- chore(deps): update github actions @[renovate[bot]](https://github.com/apps/renovate) (#41)
+- chore(deps): update dependency ansible-core to ~=2.22.0 @[renovate[bot]](https://github.com/apps/renovate) (#42)
+- chore(deps): update dependency molecule to ~=26.11.1 @[renovate[bot]](https://github.com/apps/renovate) (#44)
+- chore(deps): update dependency ansible-lint to ~=26.11.1 @[renovate[bot]](https://github.com/apps/renovate) (#43)
+- chore(deps): update dependency molecule-plugins to ~=26.11.0 @[renovate[bot]](https://github.com/apps/renovate) (#45)
+- chore(renovate): production-grade automerge and grouping @brpaz (#39)
+- chore(deps): update dependency pytest to ~=9.2.0 @[renovate[bot]](https://github.com/apps/renovate) (#38)
+- chore(deps): update dependency molecule to ~=26.10.0 @[renovate[bot]](https://github.com/apps/renovate) (#35)
+- chore(deps): update dependency ansible-lint to ~=26.10.0 @[renovate[bot]](https://github.com/apps/renovate) (#34)
+- chore(deps): update dependency molecule to ~=26.9.0 @[renovate[bot]](https://github.com/apps/renovate) (#32)
+- chore(deps): update dependency ansible-lint to ~=26.9.0 @[renovate[bot]](https://github.com/apps/renovate) (#31)
+- chore(deps): pin dependencies @[renovate[bot]](https://github.com/apps/renovate) (#30)
+
+</details>
+**Full Changelog**: <https://github.com/brpaz/ansible-role-swarm_grafana_alloy/compare/v0.2.4...v0.2.5>
 ## v0.2.4 - 2026-09-06
 
 ### What's Changed
@@ -17,11 +48,9 @@
 - chore(deps): update dependency ansible-lint to ~=25.12.2 @[renovate[bot]](https://github.com/apps/renovate) (#13)
 - chore(deps): update dependency molecule to ~=25.12.0 @[renovate[bot]](https://github.com/apps/renovate) (#14)
 - chore(deps): update dependency docker to ~=7.2.0 @[renovate[bot]](https://github.com/apps/renovate) (#25)
-
 </details>
 **Full Changelog**: <https://github.com/brpaz/ansible-role-swarm_grafana_alloy/compare/v0.2.3...v0.2.4>
 ## v0.2.3 - 2025-06-09
-
 ### What's Changed
 
 - fix: cadvisor metrics not being reported due to missing volume mounts @brpaz (#11)
