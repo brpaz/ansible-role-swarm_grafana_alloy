@@ -1,0 +1,4 @@
+---
+# Not an Ansible file
+exclude_paths:
+  - .draftsman.yml
